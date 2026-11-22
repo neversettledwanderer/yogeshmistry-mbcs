@@ -2,6 +2,21 @@
 
 All notable changes to this website are documented in this file.
 
+## 2026-11-22
+
+### Security
+
+- Updated the local build/development environment from locked Vite 7.3.0 to 7.3.8, addressing GHSA-p4f5-76q4-ffq7 (network-exposed development-server remote code execution).
+- Raised the declared development dependency from ^7.2.4 to ^7.3.8 and refreshed its npm lockfile entry. No other locked package versions changed.
+
+### Validation and release status
+
+- Clean npm installation, production build (including TypeScript and static services/privacy generation), and lint passed on Node 22.18.0 / npm 10.9.3.
+- Loopback-only development and preview servers returned HTTP 200 HTML for /, /services/ and /privacy/. These were request checks, not visual browser checks.
+- npm audit reported no Vite finding and zero critical findings; 16 other package findings remain (11 high, 4 moderate, 1 low).
+- Aikido sign-in succeeded, but issue retrieval is disabled by workspace MCP permissions; Aikido closure remains unverified.
+- Owner authorised commit, push and GitHub Pages deployment on 22 November 2026. Deployment outcome is checked after this commit; no production configuration change.
+
 ## 2026-08-28
 
 ### Added

@@ -22,3 +22,13 @@ Alternatives and trade-off: A client-only route would depend on the Pages fallba
 Decision: Use the confirmed public form link and share the WhatsApp and privacy choices on both pages.
 Reason: The public form lists all seven services. Earlier prefill values were not confirmed against current options.
 Trade-off: The visitor chooses the service and website source in the form. Keep legacy URL definitions available and coordinate any future attribution changes with the intake owner.
+
+## 2026-11-22 · Vite development-environment security update
+
+Model: not available
+Task: Remediate the critical Vite alert without unrelated dependency changes.
+Decision: Set Vite to ^7.3.8 and lock 7.3.8 in an isolated checkout based on cfd6dc337bf6d96a04fdbb7036a786f5a7b37e13.
+Reason: 7.3.8 is the first patched 7.x release for GHSA-p4f5-76q4-ffq7. Keeping the existing major version minimises compatibility risk and prevents fresh resolution of earlier vulnerable 7.x releases.
+Alternatives: A Vite 8 migration or broad npm audit fix would expand scope. A lockfile-only update would leave an unnecessarily vulnerable declared minimum.
+Trade-offs: Other dependency advisories remain. Runtime CLI overrides and tunnels are not audited; keep development servers private. GitHub Pages serves static output, not Vite's development server.
+Risk: Low; build and development tooling could regress. Recovery: restore package.json and package-lock.json from the base revision and run npm ci, build and lint. Restoring the old version reintroduces the vulnerability; use only for diagnosis with private development servers.
