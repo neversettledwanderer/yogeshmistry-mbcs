@@ -1,3 +1,15 @@
+# Published release — 23 November 2026
+
+Release commit: f272571681d9e61c67f55c2ebb1ac549dc0cfe61. Owner explicitly authorised commit, push and deployment. Pushed to main. Authenticated GitHub Pages API reported this exact commit built successfully at 2026-11-23T07:57:59Z. Pages publishes the repository root with HTTPS enforced.
+
+Live acceptance checks passed on https://www.yogeshmistry.com/: homepage/services/privacy HTTP 200; expected titles, final canonicals, static content, parsed JSON-LD and approved identity; seven catalogue cards; new JS/CSS bytes match the local release; sitemap returns all three canonical URLs; Cloudflare-managed robots includes the sitemap declaration. Root and nested missing URLs return 404 with the distinct noindex error body and root-relative CSS. HTTP/apex and slashless service/privacy links reach the correct HTTPS www destinations. Six PDFs and two image destinations returned 200.
+
+Browser: live homepage and navigation to catalogue observed, native scope disclosure opened, seven services displayed, no console errors/warnings observed. A 390px DOM check reported no horizontal overflow; its screenshot rendering was inconclusive, so it is not treated as a comprehensive mobile visual audit. Desktop screenshot saved locally. No form submission or WhatsApp message; existing destination links preserved. No account/CDN policy changes.
+
+Search Console ownership/submission/indexing and search rankings remain unverified. Effective robots includes Cloudflare policy; this verifies the response and sitemap only, not actual access by every crawler. Existing dependency advisories and prior analytics/privacy review limitation remain. Recovery: revert release f272571 through normal Git flow, rebuild/redeploy if needed, then check pages, assets, enquiries, statuses and redirects. Subsequent verification-doc commit does not change generated site artifacts.
+
+Earlier proposal/session records follow for traceability; their statements that publication is pending are superseded by this release record.
+
 # Approved identity — 22 November 2026
 
 The owner chose **Yogesh Mistry MBCS** with **AI & Automation Services** as descriptor. This supersedes the .ai brand proposal recorded below. Source, website schema, page heads, social metadata and generated HTML now use that choice. All website addresses remain on www.yogeshmistry.com.
