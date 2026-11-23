@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /yogeshmistry-website-source/
+
+Sitemap: https://www.yogeshmistry.com/sitemap.xml

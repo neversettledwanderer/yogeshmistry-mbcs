@@ -1,11 +1,4 @@
-import { useEffect } from 'react'
-
 export default function PrivacyNotice() {
-  useEffect(() => {
-    document.title = 'Privacy Notice — Yogesh Mistry'
-    document.querySelector('link[rel="canonical"]')?.setAttribute('href', 'https://www.yogeshmistry.com/privacy')
-  }, [])
-
   const heading = 'text-2xl font-semibold tracking-tight mt-10 mb-3 text-neutral-900'
   const link = 'underline underline-offset-4 focus-visible:outline focus-visible:outline-2'
 

@@ -16,7 +16,7 @@ import ServiceEnquiry from '../components/ServiceEnquiry'
 const ease = [0.22, 1, 0.36, 1] as const
 
 const fadeUp = {
-  initial: { opacity: 0, y: 32 },
+  initial: false,
   whileInView: { opacity: 1, y: 0 },
   viewport: { once: true, margin: '-80px' },
   transition: { duration: 0.7, ease },
@@ -79,7 +79,7 @@ export default function StudioCV() {
       <nav aria-label="Main navigation" className="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-[#f7f5f1]/70 border-b border-black/5">
         <div className="max-w-6xl mx-auto flex flex-wrap sm:flex-nowrap justify-between items-center px-4 sm:px-6 py-2 sm:py-4">
           <span className="font-semibold tracking-tight text-lg">
-            Yogesh Mistry<span className="text-[#e8763a]">.</span>
+            {profile.name}<span className="text-[#e8763a]"> MBCS</span>
           </span>
           <div className="flex w-full flex-wrap sm:w-auto items-center gap-x-3 sm:gap-x-6 text-xs sm:text-sm">
             <a href="#problems" className="hidden md:inline text-neutral-500 hover:text-black transition-colors">Problems</a>
@@ -103,7 +103,7 @@ export default function StudioCV() {
             initial={false}
             className="text-sm font-medium tracking-[0.2em] uppercase text-[#e8763a] mb-6"
           >
-            {profile.role} · {profile.location}
+            AI &amp; automation services · {profile.location}
           </motion.p>
           <motion.h1
             initial={false}

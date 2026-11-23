@@ -2,6 +2,7 @@
 
 export const profile = {
   name: 'Yogesh Mistry',
+  brandName: 'Yogesh Mistry MBCS',
   nameWithCredential: 'Yogesh Mistry MBCS',
   credential: 'MBCS',
   bcsLine: 'Professional Member (MBCS) of BCS, The Chartered Institute for IT',

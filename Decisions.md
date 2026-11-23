@@ -32,3 +32,29 @@ Reason: 7.3.8 is the first patched 7.x release for GHSA-p4f5-76q4-ffq7. Keeping 
 Alternatives: A Vite 8 migration or broad npm audit fix would expand scope. A lockfile-only update would leave an unnecessarily vulnerable declared minimum.
 Trade-offs: Other dependency advisories remain. Runtime CLI overrides and tunnels are not audited; keep development servers private. GitHub Pages serves static output, not Vite's development server.
 Risk: Low; build and development tooling could regress. Recovery: restore package.json and package-lock.json from the base revision and run npm ci, build and lint. Restoring the old version reintroduces the vulnerability; use only for diagnosis with private development servers.
+
+## 2026-11-22 · yogeshmistry.ai brand and discoverability
+
+Model: not available as a verified exact identifier.
+Task: Associate the owner's chosen brand with existing AI/automation services and the .com website.
+Decision: Use yogeshmistry.ai as a visible brand and WebSite name, while retaining www.yogeshmistry.com as canonical, CNAME and every site URL. Owner does not own the .ai domain. Keep Yogesh Mistry as Person/provider and approved seven-service data unchanged. Extend the existing rendering entry to generate all public pages, with static service catalogue and home/privacy hydration.
+Reason: Current remote has newer services and Vite fixes than the uncommitted October copy. A fresh isolated checkout prevents overwriting that work. Shared catalogue data prevents price/scope drift.
+Alternatives: Purchasing/migrating domains was not requested; using the stale checkout would regress current work; a new rendering framework/dependency is unnecessary.
+Trade-offs: Brand-shaped domain may be typed by visitors; always show .com as website. Initial scroll reveals no longer hide static content. Medium rendering/build risk; validation, known limits and recovery to baseline 635a690 are in SEO-REVIEW.md. No publishing authorised for this proposal.
+
+## 2026-11-22 · Approved professional name
+
+Model: not available as a verified exact identifier.
+Task: Apply the owner's accepted naming recommendation while preserving layout.
+Decision: Use Yogesh Mistry MBCS as the primary displayed identity and AI & Automation Services as descriptor. Keep all website URLs on yogeshmistry.com. The earlier yogeshmistry.ai proposal is superseded; the .ai domain is not owned. Optional use of an existing social handle does not change the website identity.
+Reason: The owner explicitly accepted this recommendation and requested the relevant changes. MBCS stays attached to the person's name. Existing design and seven-service catalogue remain.
+Alternatives: The .ai brand and combined .ai MBCS name were considered and declined in favour of professional-name continuity.
+Trade-offs/validation: Service wording still communicates relevance without a domain-shaped brand. All original layout class expressions retained; production build, lint and five SEO tests passed. Full mockup regenerated from the actual build. Publication still requires the previously requested review/approval.
+
+## 2026-11-23 · Publication approval
+
+Model: not available as a verified exact identifier.
+Task: Publish the reviewed professional-name and SEO update.
+Decision: Commit the current source and matching root artifacts to main, using the verified existing GitHub Pages publishing setup. No hosting migration or DNS change.
+Reason: Owner explicitly authorised commit, push and deployment after mockup review. Production checks passed against current remote base 635a690.
+Trade-off: GitHub build success alone is insufficient; verify real custom-domain pages, assets, redirects, robots and 404 after release. Recovery uses a targeted revert of the release commit and live regression checks.

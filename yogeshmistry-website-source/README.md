@@ -95,3 +95,12 @@ Review the generated page locally before committing or publishing.
 - Live systems, prototypes, and research labelled separately.
 - No invented clients, testimonials, or outcomes.
 - Essential hero content remains visible without an entrance-animation delay.
+
+
+## 22 November 2026 — Brand and discoverability proposal
+
+The approved identity is **Yogesh Mistry MBCS**, with **AI & Automation Services** as descriptor. Website URLs use `www.yogeshmistry.com`. The earlier .ai branding proposal is superseded.
+
+From `yogeshmistry-website-source/`, run `npm ci`, `npm run build`, `npm test` and `npm run lint`. `scripts/build-pages.mjs` now generates homepage, services, privacy and a distinct 404 using the existing Vite server-render bundle. It replaces the separate privacy/services generators. Copy each corresponding dist HTML file to the repository root, including `dist/services/` and `dist/privacy/`, plus robots.txt, sitemap.xml and generated assets. Never overwrite 404.html with the homepage.
+
+Brand data lives in `src/data/cv.ts`; approved service prices, scope and qualifiers remain in `src/data/services.ts`. Schema uses those same data sources. See the repository-root `SEO-REVIEW.md` for validation, outstanding release checks and rollback. Changes are local and require owner review before commit/publication.

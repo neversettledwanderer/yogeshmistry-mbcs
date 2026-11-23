@@ -1,3 +1,4 @@
+import { profile } from '../data/cv'
 import ServiceEnquiry from '../components/ServiceEnquiry'
 import { serviceTiers } from '../data/services'
 
@@ -7,7 +8,7 @@ export default function ServicesPricing() {
       <a href="#main" className="sr-only focus:not-sr-only">Skip to content</a>
       <header className="border-b border-black/10 px-6">
         <nav aria-label="Main navigation" className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 py-2">
-          <a href="/" className="inline-flex min-h-11 items-center text-lg font-semibold tracking-tight">Yogesh Mistry<span className="text-[#e8763a]">.</span></a>
+          <a href="/" className="inline-flex min-h-11 items-center text-lg font-semibold tracking-tight">{profile.name}<span className="text-[#e8763a]"> MBCS</span></a>
           <div className="flex flex-wrap items-center gap-x-4 text-sm">
             <a className="inline-flex min-h-11 items-center font-semibold" aria-current="page" href="/services/">Services &amp; Pricing</a>
             <a className="inline-flex min-h-11 items-center hover:underline" href="/#work">Work</a>
@@ -18,10 +19,10 @@ export default function ServicesPricing() {
       </header>
       <main id="main" className="mx-auto max-w-6xl px-6 py-16 md:py-24">
         <h1 className="mb-4 text-4xl font-semibold tracking-tight md:text-6xl">
-          Services &amp; Pricing<span className="text-[#e8763a]">.</span>
+          AI &amp; Automation Services<span className="text-[#e8763a]">.</span>
         </h1>
         <p className="max-w-2xl text-lg text-neutral-600">
-          Compare seven services across three tiers. Prices marked “from” depend on the scope we agree before work starts.
+          Services and pricing from {profile.brandName}. Compare seven services across three tiers. Prices marked “from” depend on the scope we agree before work starts.
         </p>
         {serviceTiers.map((tier, index) => (
           <section key={tier.id} id={tier.id} aria-labelledby={`${tier.id}-title`} className="mt-12 scroll-mt-6">

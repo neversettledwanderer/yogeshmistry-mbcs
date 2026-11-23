@@ -34,3 +34,30 @@ Validation limits: HTTP checks do not establish rendered appearance or interacti
 Risk: Low tooling compatibility risk; no architectural or execution-flow change. Restore both dependency files from the base revision and rerun npm ci/build/lint to recover, noting that this restores vulnerable Vite and requires private-only development use.
 Release: Owner authorised commit, push and GitHub Pages deployment on 22 November 2026. Push the reviewed patch to main and verify the resulting Pages run. The earlier validation limits describe the pre-release checks.
 Outstanding: Confirm Pages deployment after pushing; then rescan the repository in Aikido and confirm closure. Other dependency findings need separate triage. Documentation updated: CHANGELOG.md, Decisions.md, Handover.md. No Architecture.md, Flow.md, Constraints.md or TestChecklist.md exists in this checkout; none was created for this focused dependency update.
+
+## 2026-11-22 · Brand/search proposal — current session
+
+Completed: fresh remote inspection found 635a690 and live sitemap HTTP 200; preserved the older uncommitted website folder and worked in website-current. Prepared yogeshmistry.ai brand label, AI/automation titles and catalogue heading, shared service/portfolio schema, static homepage/privacy/404 and existing catalogue rendering.
+Modified: brand/copy/rendering/build/crawl/test files and generated root HTML/assets; both READMEs, Decisions and SEO-REVIEW. No approved service prices/scopes, enquiry mappings, CNAME, security policy or lockfile changes.
+Decisions: user has no .ai domain; all actual site URLs stay .com. Retain seven-service catalogue/Vite 7.3.8; extend existing rendering rather than transplanting stale output. Grokbot is no longer part of the workflow.
+Tests Run: npm ci --ignore-scripts, build/TypeScript, lint, five SEO tests; desktop/mobile browser, seven cards, privacy direct-index hydration and console checks. Passed after correcting a text assertion for React comment separators.
+Validation: generated copies checked and diff reviewed. Live search visibility/Google rankings not proved. No publication in this session.
+Risk: medium build/hydration risk; recover using base 635a690 or eventual targeted release revert, preserving later work. SEO-REVIEW has verification/recovery details.
+Untested/Known Limitations: deployed 404/edge robots, Search Console indexing, full accessibility, external schema validation. 16 existing dependency advisories and old Browserslist data remain.
+Outstanding Work: owner review before commit/push; then live release verification and Search Console checks. No external profiles changed, form submitted or WhatsApp message sent.
+Recommended Next Step: review the services preview and SEO-REVIEW, approve or revise before publishing. Documentation Updated: Handover, Decisions, READMEs, SEO-REVIEW. No Architecture/Flow/Constraints/TestChecklist suite exists; related evidence is consolidated in the review.
+
+## 2026-11-22 · Accepted naming recommendation applied
+
+Completed: owner accepted Yogesh Mistry MBCS as primary identity with AI & Automation Services descriptor and asked for relevant changes. Updated visible name, introduction, titles, OG/Twitter metadata, WebSite schema and generated pages; removed the .ai brand from current output. Updated the full mockup from the actual build.
+Modified: cv.ts brandName, homepage/catalogue copy, HTML template/build-pages metadata, SEO tests, generated deployment HTML/assets and ../mockup; READMEs, Decisions and SEO-REVIEW. Earlier decision records retained as superseded history.
+Validation: npm run build (TypeScript/Vite), npm test (5/5), npm run lint passed. Compared every original className expression on homepage and catalogue with baseline 635a690; all retained. No new dependency, price, scope, credential or enquiry destination changes.
+Risk: Low copy/metadata risk for this incremental edit; overall unpublished rendering proposal remains medium risk. Recover by targeted reversal of naming edits and rebuild, preserving existing work; full proposal recovery remains in SEO-REVIEW.
+Outstanding: review refreshed mockup; commit/push/publication not performed. Search Console and deployed edge checks remain release tasks. Documentation updated in this session; no architecture changes or new documentation hierarchy.
+
+## 2026-11-23 · Authorised SEO/name release
+
+Owner explicitly requested commit, push to GitHub and deployment. Preflight: origin/main remains 635a6909ca77685ac0868dd9aaf483914c526bd4; authenticated Pages configuration is legacy publishing from main at repository root, custom-domain URL https://www.yogeshmistry.com/, HTTPS enforced.
+Re-ran production build/TypeScript, five SEO tests and lint: all passed. Rechecked generated deployment copies, original homepage/catalogue layout classes, unchanged service catalogue/enquiry mappings/CNAME/lockfile, and whitespace. Removed only an untracked superseded bundle generated during this proposal. Browser mockup was reviewed in preceding session.
+Release scope: approved Yogesh Mistry MBCS identity, AI & Automation Services descriptor, static content, metadata/schema, sitemap/robots and distinct 404. Medium rendering risk; restore point 635a690. Recovery: revert this release commit through normal Git flow, redeploy, verify homepage/catalogue/privacy/enquiry links and domain redirects. Earlier .ai proposal is superseded; no .ai domain is required.
+Release status at commit: authorised to push; GitHub Pages result and live acceptance checks pending. Required checks: 200 pages and assets, final canonicals, sitemap and effective edge robots, 404 status/body/nested assets, redirects and rendered content. Search Console/indexing remains separate and unverified. Existing dependency/Browserslist advisories unchanged.
