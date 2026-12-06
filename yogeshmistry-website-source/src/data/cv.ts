@@ -115,28 +115,6 @@ export const projects = [
     highlight: 'Evidence-backed research · deterministic deduplication · human approval',
   },
   {
-    name: 'Lustre — AI Jewellery Photo Editor',
-    portfolioGroup: 'building' as const,
-    portfolioOrder: 3,
-    status: 'in-progress' as const,
-    stage: 'PRD complete — prototyping',
-    description:
-      'A Google-first AI image editor for jewellery e-commerce: upload a plain product photo, then direct it with natural language ("place this gold ring on warm beige marble with soft luxury lighting"). Multi-turn Gemini editing, curated style presets (Bridal, Dark Premium, Etsy Listing…), before/after slider — and strict anti-hallucination guardrails so the product itself is never altered. Architected with a modular provider layer: AI Studio → Gemini API → Vertex AI.',
-    tags: ['Gemini API', 'Multimodal AI', 'Prompt Design', 'E-commerce'],
-    highlight: 'Full PRD + technical blueprint written',
-  },
-  {
-    name: 'OmS Core — Unified Retail Operating Suite',
-    portfolioGroup: 'building' as const,
-    portfolioOrder: 2,
-    status: 'in-progress' as const,
-    stage: 'PRD v1.0 — Phase 1',
-    description:
-      'A unified cloud operating system for a multi-channel jewellery retailer (Shopify, Amazon, Etsy, eBay, TikTok Shops + 3PL): two-way inventory sync via Apps Script, barcode scan intake through AppSheet, an on-brand Gemini copywriter with strict brand-voice rules, automated invoice parsing, and sub-3-second Looker Studio dashboards backed by BigQuery. Built for a non-technical founder — touch-first, plain-language, zero spreadsheets.',
-    tags: ['Google Apps Script', 'AppSheet', 'BigQuery', 'Gemini API'],
-    highlight: '6 storefronts + warehouse, one touch-first portal',
-  },
-  {
     name: 'Notion × ClickUp Hybrid System',
     portfolioGroup: 'live' as const,
     portfolioOrder: 2,
@@ -179,14 +157,6 @@ export const pipeline = [
   {
     name: 'Upwork Freelance Automation Suite',
     note: 'In testing — discovery agents and proposal writer targeting gig-to-proposal in under 15 minutes.',
-  },
-  {
-    name: 'Lustre — AI Jewellery Photo Editor',
-    note: 'PRD complete, prototyping with Gemini image editing — commercial-grade product imagery for small sellers.',
-  },
-  {
-    name: 'OmS Core — Unified Retail OS',
-    note: 'PRD v1.0 approved — multi-channel inventory sync and AI copywriting for a real jewellery business.',
   },
 ]
 
