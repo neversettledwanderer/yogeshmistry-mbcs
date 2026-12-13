@@ -43,7 +43,20 @@ test('schema ties brand to person, preserves seven scopes and qualified prices',
   const workflow=services.find(service=>service.name==='Workflow Automation')
   assert.equal(workflow.offers.priceSpecification.minPrice,295)
   assert.equal(workflow.offers.priceSpecification.price,undefined)
-  assert.equal(graph(pages[0]).filter(node=>node['@type']==='CreativeWork').length,7)
+  const projects=graph(pages[0]).filter(node=>node['@type']==='CreativeWork')
+  assert.deepEqual(projects.map(node=>node.name).sort(), [
+    'AI Job Search & Application System',
+    'AI Variance Reporting Toolkit',
+    'LLM Evaluation for Business Use',
+    'Notion × ClickUp Hybrid System',
+    'UK AI & Technology Intelligence System',
+  ])
+})
+test('retired portfolio entries and PDFs are absent', async()=>{
+  for (const html of pages)
+    assert.doesNotMatch(html, /lustre|oms[ -]core/i)
+  for (const file of ['lustre-portfolio.pdf','oms-core-portfolio.pdf'])
+    await assert.rejects(access(`dist/assets/${file}`), {code:'ENOENT'})
 })
 test('internal links, local assets and fragments resolve',async()=>{
   for(const html of pages)for(const [,raw] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
